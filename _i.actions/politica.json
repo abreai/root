@@ -1,0 +1,17 @@
+{
+	"issues": {
+		"ativa": true,
+		"criar": "proprietario",
+		"alterar": "proprietario",
+		"remover": "proprietario"
+	},
+	"integracoes": {
+		"ativa": false,
+		"permissoes": {
+			"criar": false,
+			"alterar": false,
+			"remover": false
+		},
+		"instalacoes": {}
+	}
+}
